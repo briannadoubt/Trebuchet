@@ -53,7 +53,7 @@ Complete documentation for Xcode project support with automatic dependency analy
 ## SQLite Persistence & Sharding
 
 ### Architecture
-- **[trebuchet_sqlite_architecture_canvas.md](../trebuchet_sqlite_architecture_canvas.md)** - Full SQLite architecture design
+- **[trebuchet_sqlite_architecture_canvas.md](trebuchet_sqlite_architecture_canvas.md)** - Full SQLite architecture design
   - Storage modes (persistent node, portable log)
   - Maglev consistent hashing for shard assignment
   - Lazy read-through migration on shard count changes

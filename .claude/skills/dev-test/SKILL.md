@@ -3,7 +3,7 @@ name: dev-test
 description: Run the complete dev server test workflow for the Aura project
 ---
 
-Execute the dev server test workflow from DEV_SERVER_TEST_PROMPT.md:
+Execute the dev server test workflow from DevelopmentDocs/DEV_SERVER_TEST_PROMPT.md:
 
 1. Clean the .trebuchet directory in the Aura project: `cd /Users/bri/dev/Aura && rm -rf .trebuchet`
 2. Run the dev server with verbose output:
@@ -18,7 +18,7 @@ Execute the dev server test workflow from DEV_SERVER_TEST_PROMPT.md:
 If build fails:
 - Analyze the error output
 - Identify the error pattern (actor isolation, module not found, streaming handler error)
-- Refer to DEV_SERVER_TEST_PROMPT.md for fix patterns
+- Refer to DevelopmentDocs/DEV_SERVER_TEST_PROMPT.md for fix patterns
 - Apply the fix if possible
 - Rebuild trebuchet if changes were made to Trebuchet sources
 - Retry (max 3 attempts)
