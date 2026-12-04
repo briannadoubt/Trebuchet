@@ -29,7 +29,13 @@ public final class WebSocketTransport: TrebuchetTransport, @unchecked Sendable {
     private let incomingContinuation: AsyncStream<TransportMessage>.Continuation
     public let incoming: AsyncStream<TransportMessage>
 
-    public init(tlsConfiguration: TLSConfiguration? = nil) {
+    /// Create a WASI WebSocket transport.
+    ///
+    /// - Parameters:
+    ///   - tlsConfiguration: Unused on WASI; the browser handles TLS based on the URL scheme.
+    ///   - headers: Accepted for API parity with the native transport, but ignored:
+    ///     the browser WebSocket API does not allow setting custom request headers.
+    public init(tlsConfiguration: TLSConfiguration? = nil, headers: [String: String] = [:]) {
         JavaScriptEventLoop.installGlobalExecutor()
 
         var continuation: AsyncStream<TransportMessage>.Continuation!
